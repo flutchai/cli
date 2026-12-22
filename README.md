@@ -5,7 +5,7 @@ Command-line tool for managing Amelie graph versions and deployments.
 ## Installation
 
 ```bash
-npm install -g flutch-cli
+npm install -g @flutchai/flutch-cli
 ```
 
 ## Quick Start
